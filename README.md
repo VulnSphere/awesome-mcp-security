@@ -20,6 +20,7 @@ An opinionated list of awesome MCP(Model Context Protocol) security
 
 ## Tool
 
+- [mcp-pulse](https://github.com/foredstudio/mcp-pulse) - Open-source Rust MCP security and observability proxy with policy enforcement, prompt-injection/secret scanning, and structured audit logs. Live remote MCP security auditor at [x402.fored.id/mcp](https://x402.fored.id/mcp).
 [mcp_sec_scanner](https://github.com/VulnSphere/mcp_sec_scanner)
 
 [MCP-Shield](https://github.com/riseandignite/mcp-shield)
